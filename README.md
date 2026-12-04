@@ -20,6 +20,7 @@
 | [0486-predict-the-winner](https://github.com/adityatejash/LeetCode/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/adityatejash/LeetCode/tree/master/0494-target-sum) |
 | [0561-array-partition](https://github.com/adityatejash/LeetCode/tree/master/0561-array-partition) |
+| [0575-distribute-candies](https://github.com/adityatejash/LeetCode/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/adityatejash/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [645-set-mismatch](https://github.com/adityatejash/LeetCode/tree/master/645-set-mismatch) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/adityatejash/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -302,6 +303,7 @@
 | [0229-majority-element-ii](https://github.com/adityatejash/LeetCode/tree/master/0229-majority-element-ii) |
 | [0299-bulls-and-cows](https://github.com/adityatejash/LeetCode/tree/master/0299-bulls-and-cows) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/adityatejash/LeetCode/tree/master/0423-reconstruct-original-digits-from-english) |
+| [0575-distribute-candies](https://github.com/adityatejash/LeetCode/tree/master/0575-distribute-candies) |
 | [0817-linked-list-components](https://github.com/adityatejash/LeetCode/tree/master/0817-linked-list-components) |
 | [0874-walking-robot-simulation](https://github.com/adityatejash/LeetCode/tree/master/0874-walking-robot-simulation) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/adityatejash/LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
