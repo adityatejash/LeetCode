@@ -165,6 +165,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/adityatejash/LeetCode/tree/master/0002-add-two-numbers) |
 | [19-remove-nth-node-from-end-of-list](https://github.com/adityatejash/LeetCode/tree/master/19-remove-nth-node-from-end-of-list) |
 | [25-reverse-nodes-in-k-group](https://github.com/adityatejash/LeetCode/tree/master/25-reverse-nodes-in-k-group) |
 | [82-remove-duplicates-from-sorted-list-ii](https://github.com/adityatejash/LeetCode/tree/master/82-remove-duplicates-from-sorted-list-ii) |
@@ -231,6 +232,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/adityatejash/LeetCode/tree/master/0002-add-two-numbers) |
 | [168-excel-sheet-column-title](https://github.com/adityatejash/LeetCode/tree/master/168-excel-sheet-column-title) |
 | [172-factorial-trailing-zeroes](https://github.com/adityatejash/LeetCode/tree/master/172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/adityatejash/LeetCode/tree/master/0263-ugly-number) |
@@ -490,6 +492,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/adityatejash/LeetCode/tree/master/0002-add-two-numbers) |
 | [0486-predict-the-winner](https://github.com/adityatejash/LeetCode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/adityatejash/LeetCode/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/adityatejash/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
