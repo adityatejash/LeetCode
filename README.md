@@ -156,6 +156,7 @@
 | [3210-find-the-encrypted-string](https://github.com/adityatejash/LeetCode/tree/master/3210-find-the-encrypted-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/adityatejash/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/adityatejash/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adityatejash/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/adityatejash/LeetCode/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/adityatejash/LeetCode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3853-merge-close-characters](https://github.com/adityatejash/LeetCode/tree/master/3853-merge-close-characters) |
@@ -204,6 +205,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/adityatejash/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityatejash/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2470-removing-stars-from-a-string](https://github.com/adityatejash/LeetCode/tree/master/2470-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adityatejash/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## SQL
 |  |
 | ------- |
@@ -451,6 +453,7 @@
 | [3360-stone-removal-game](https://github.com/adityatejash/LeetCode/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/adityatejash/LeetCode/tree/master/3379-transformed-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/adityatejash/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/adityatejash/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/adityatejash/LeetCode/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/adityatejash/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Enumeration
