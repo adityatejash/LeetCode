@@ -177,6 +177,7 @@
 | [25-reverse-nodes-in-k-group](https://github.com/adityatejash/LeetCode/tree/master/25-reverse-nodes-in-k-group) |
 | [82-remove-duplicates-from-sorted-list-ii](https://github.com/adityatejash/LeetCode/tree/master/82-remove-duplicates-from-sorted-list-ii) |
 | [86-partition-list](https://github.com/adityatejash/LeetCode/tree/master/86-partition-list) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/adityatejash/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [206-reverse-linked-list](https://github.com/adityatejash/LeetCode/tree/master/206-reverse-linked-list) |
 | [237-delete-node-in-a-linked-list](https://github.com/adityatejash/LeetCode/tree/master/237-delete-node-in-a-linked-list) |
 | [328-odd-even-linked-list](https://github.com/adityatejash/LeetCode/tree/master/328-odd-even-linked-list) |
@@ -190,6 +191,7 @@
 |  |
 | ------- |
 | [113-path-sum-ii](https://github.com/adityatejash/LeetCode/tree/master/113-path-sum-ii) |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/adityatejash/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0257-binary-tree-paths](https://github.com/adityatejash/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0951-flip-equivalent-binary-trees](https://github.com/adityatejash/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/adityatejash/LeetCode/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
@@ -563,6 +565,7 @@
 ## Tree
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/adityatejash/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0257-binary-tree-paths](https://github.com/adityatejash/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0951-flip-equivalent-binary-trees](https://github.com/adityatejash/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/adityatejash/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -570,6 +573,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/adityatejash/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0257-binary-tree-paths](https://github.com/adityatejash/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0951-flip-equivalent-binary-trees](https://github.com/adityatejash/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
 | [1267-count-servers-that-communicate](https://github.com/adityatejash/LeetCode/tree/master/1267-count-servers-that-communicate) |
@@ -680,6 +684,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0116-populating-next-right-pointers-in-each-node](https://github.com/adityatejash/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [1267-count-servers-that-communicate](https://github.com/adityatejash/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/adityatejash/LeetCode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Indexed Tree
