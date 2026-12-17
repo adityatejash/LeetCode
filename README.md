@@ -245,6 +245,7 @@
 | [113-path-sum-ii](https://github.com/adityatejash/LeetCode/tree/master/113-path-sum-ii) |
 | [131-palindrome-partitioning](https://github.com/adityatejash/LeetCode/tree/master/131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/adityatejash/LeetCode/tree/master/0257-binary-tree-paths) |
+| [0357-count-numbers-with-unique-digits](https://github.com/adityatejash/LeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0494-target-sum](https://github.com/adityatejash/LeetCode/tree/master/0494-target-sum) |
 ## Math
 |  |
@@ -255,6 +256,7 @@
 | [0263-ugly-number](https://github.com/adityatejash/LeetCode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/adityatejash/LeetCode/tree/master/0292-nim-game) |
 | [343-integer-break](https://github.com/adityatejash/LeetCode/tree/master/343-integer-break) |
+| [0357-count-numbers-with-unique-digits](https://github.com/adityatejash/LeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/adityatejash/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/adityatejash/LeetCode/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/adityatejash/LeetCode/tree/master/0423-reconstruct-original-digits-from-english) |
@@ -382,6 +384,7 @@
 | [0064-minimum-path-sum](https://github.com/adityatejash/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0091-decode-ways](https://github.com/adityatejash/LeetCode/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/adityatejash/LeetCode/tree/master/0115-distinct-subsequences) |
+| [0357-count-numbers-with-unique-digits](https://github.com/adityatejash/LeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0397-integer-replacement](https://github.com/adityatejash/LeetCode/tree/master/0397-integer-replacement) |
 | [0486-predict-the-winner](https://github.com/adityatejash/LeetCode/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/adityatejash/LeetCode/tree/master/0494-target-sum) |
