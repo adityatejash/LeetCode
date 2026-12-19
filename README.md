@@ -124,6 +124,7 @@
 | [0091-decode-ways](https://github.com/adityatejash/LeetCode/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/adityatejash/LeetCode/tree/master/0115-distinct-subsequences) |
 | [165-compare-version-numbers](https://github.com/adityatejash/LeetCode/tree/master/165-compare-version-numbers) |
+| [0171-excel-sheet-column-number](https://github.com/adityatejash/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/adityatejash/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0257-binary-tree-paths](https://github.com/adityatejash/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0299-bulls-and-cows](https://github.com/adityatejash/LeetCode/tree/master/0299-bulls-and-cows) |
@@ -254,6 +255,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/adityatejash/LeetCode/tree/master/0002-add-two-numbers) |
 | [168-excel-sheet-column-title](https://github.com/adityatejash/LeetCode/tree/master/168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/adityatejash/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [172-factorial-trailing-zeroes](https://github.com/adityatejash/LeetCode/tree/master/172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/adityatejash/LeetCode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/adityatejash/LeetCode/tree/master/0292-nim-game) |
