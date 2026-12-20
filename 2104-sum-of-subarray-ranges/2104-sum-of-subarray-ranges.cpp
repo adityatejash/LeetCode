@@ -4,19 +4,14 @@ public:
         long long ans = 0;
 
         for (int i=0; i<nums.size(); i++) {
-            vector<int> largest;
-            vector<int> smallest;
-
-            largest.push_back(nums[i]);
-            smallest.push_back(nums[i]);
-
-            for (int j=i+1; j<nums.size(); j++) {
-                largest.push_back(max(largest.back(), nums[j]));
-                smallest.push_back(min(smallest.back(), nums[j]));
-            }
+            int largest = nums[i];
+            int smallest = nums[i];
 
             for (int j=i; j<nums.size(); j++) {
-                ans += (largest[j-i] - smallest[j-i]);
+                largest = max(nums[j], largest);
+                smallest = min(nums[j], smallest);
+
+                ans += (largest - smallest);
             }
         }
 
