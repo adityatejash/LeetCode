@@ -21,6 +21,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/adityatejash/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0384-shuffle-an-array](https://github.com/adityatejash/LeetCode/tree/master/0384-shuffle-an-array) |
 | [0392-is-subsequence](https://github.com/adityatejash/LeetCode/tree/master/0392-is-subsequence) |
+| [0414-third-maximum-number](https://github.com/adityatejash/LeetCode/tree/master/0414-third-maximum-number) |
 | [448-find-all-numbers-disappeared-in-an-array](https://github.com/adityatejash/LeetCode/tree/master/448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityatejash/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityatejash/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -422,6 +423,7 @@
 | [0242-valid-anagram](https://github.com/adityatejash/LeetCode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/adityatejash/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/adityatejash/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/adityatejash/LeetCode/tree/master/0414-third-maximum-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityatejash/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/adityatejash/LeetCode/tree/master/0561-array-partition) |
 | [0628-maximum-product-of-three-numbers](https://github.com/adityatejash/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
