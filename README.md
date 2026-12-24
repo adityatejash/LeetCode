@@ -269,6 +269,7 @@
 | [172-factorial-trailing-zeroes](https://github.com/adityatejash/LeetCode/tree/master/172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/adityatejash/LeetCode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/adityatejash/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/adityatejash/LeetCode/tree/master/0319-bulb-switcher) |
 | [343-integer-break](https://github.com/adityatejash/LeetCode/tree/master/343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/adityatejash/LeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0384-shuffle-an-array](https://github.com/adityatejash/LeetCode/tree/master/0384-shuffle-an-array) |
@@ -693,6 +694,7 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/adityatejash/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/adityatejash/LeetCode/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
