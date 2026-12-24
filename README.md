@@ -264,6 +264,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/adityatejash/LeetCode/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/adityatejash/LeetCode/tree/master/0050-powx-n) |
 | [168-excel-sheet-column-title](https://github.com/adityatejash/LeetCode/tree/master/168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/adityatejash/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [172-factorial-trailing-zeroes](https://github.com/adityatejash/LeetCode/tree/master/172-factorial-trailing-zeroes) |
@@ -561,6 +562,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/adityatejash/LeetCode/tree/master/0002-add-two-numbers) |
+| [0050-powx-n](https://github.com/adityatejash/LeetCode/tree/master/0050-powx-n) |
 | [0486-predict-the-winner](https://github.com/adityatejash/LeetCode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/adityatejash/LeetCode/tree/master/0509-fibonacci-number) |
 | [3483-unique-3-digit-even-numbers](https://github.com/adityatejash/LeetCode/tree/master/3483-unique-3-digit-even-numbers) |
