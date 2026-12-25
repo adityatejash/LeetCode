@@ -635,6 +635,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/adityatejash/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/adityatejash/LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0257-binary-tree-paths](https://github.com/adityatejash/LeetCode/tree/master/0257-binary-tree-paths) |
+| [0429-n-ary-tree-level-order-traversal](https://github.com/adityatejash/LeetCode/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0951-flip-equivalent-binary-trees](https://github.com/adityatejash/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/adityatejash/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/adityatejash/LeetCode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
@@ -761,6 +762,7 @@
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/adityatejash/LeetCode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/adityatejash/LeetCode/tree/master/0199-binary-tree-right-side-view) |
+| [0429-n-ary-tree-level-order-traversal](https://github.com/adityatejash/LeetCode/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [1267-count-servers-that-communicate](https://github.com/adityatejash/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/adityatejash/LeetCode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Indexed Tree
