@@ -4,10 +4,6 @@ public:
         unordered_map<int, bool> m;
 
         for (int n : bulbs) {
-            m[n] = false;
-        }
-
-        for (int n : bulbs) {
             m[n] = !m[n];
         }
 
