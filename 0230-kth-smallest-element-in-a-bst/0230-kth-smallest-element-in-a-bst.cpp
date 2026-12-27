@@ -22,10 +22,31 @@ public:
         traverse(root->right);
     }
 
+    void countingSort(vector<int>& v) {
+        int M = INT_MIN;
+        for (int n : v) {
+            M = max(M, n);
+        }
+
+        vector<int> freq (M+1, 0);
+
+        for (int n : v) {
+            freq[n]++;
+        }
+
+        int ind = 0;
+        for (int i=0; i<=M; i++) {
+            while (freq[i]) {
+                v[ind++] = i;
+                freq[i]--;
+            }
+        }
+    }
+
     int kthSmallest(TreeNode* root, int k) {
         traverse(root);
 
-        sort(v.begin(), v.end());
+        countingSort(v);
 
         return v[k-1];
     }
