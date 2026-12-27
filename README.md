@@ -11,6 +11,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/adityatejash/LeetCode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/adityatejash/LeetCode/tree/master/0162-find-peak-element) |
 | [164-maximum-gap](https://github.com/adityatejash/LeetCode/tree/master/164-maximum-gap) |
+| [0204-count-primes](https://github.com/adityatejash/LeetCode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityatejash/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityatejash/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/adityatejash/LeetCode/tree/master/0219-contains-duplicate-ii) |
@@ -273,6 +274,7 @@
 | [168-excel-sheet-column-title](https://github.com/adityatejash/LeetCode/tree/master/168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/adityatejash/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [172-factorial-trailing-zeroes](https://github.com/adityatejash/LeetCode/tree/master/172-factorial-trailing-zeroes) |
+| [0204-count-primes](https://github.com/adityatejash/LeetCode/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/adityatejash/LeetCode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/adityatejash/LeetCode/tree/master/0292-nim-game) |
 | [0319-bulb-switcher](https://github.com/adityatejash/LeetCode/tree/master/0319-bulb-switcher) |
@@ -544,6 +546,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/adityatejash/LeetCode/tree/master/0204-count-primes) |
 | [0479-largest-palindrome-product](https://github.com/adityatejash/LeetCode/tree/master/0479-largest-palindrome-product) |
 | [1291-sequential-digits](https://github.com/adityatejash/LeetCode/tree/master/1291-sequential-digits) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/adityatejash/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -664,6 +667,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/adityatejash/LeetCode/tree/master/0204-count-primes) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/adityatejash/LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1492-the-kth-factor-of-n](https://github.com/adityatejash/LeetCode/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/adityatejash/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -752,6 +756,7 @@
 ## Sieve Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/adityatejash/LeetCode/tree/master/0204-count-primes) |
 | [1390-four-divisors](https://github.com/adityatejash/LeetCode/tree/master/1390-four-divisors) |
 ## Combinatorics
 |  |
@@ -826,4 +831,12 @@
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/adityatejash/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/adityatejash/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/adityatejash/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
