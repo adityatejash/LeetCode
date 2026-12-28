@@ -283,6 +283,7 @@
 | [343-integer-break](https://github.com/adityatejash/LeetCode/tree/master/343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/adityatejash/LeetCode/tree/master/0357-count-numbers-with-unique-digits) |
 | [0384-shuffle-an-array](https://github.com/adityatejash/LeetCode/tree/master/0384-shuffle-an-array) |
+| [0398-random-pick-index](https://github.com/adityatejash/LeetCode/tree/master/0398-random-pick-index) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/adityatejash/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0415-add-strings](https://github.com/adityatejash/LeetCode/tree/master/0415-add-strings) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/adityatejash/LeetCode/tree/master/0423-reconstruct-original-digits-from-english) |
@@ -359,6 +360,7 @@
 | [0299-bulls-and-cows](https://github.com/adityatejash/LeetCode/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/adityatejash/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/adityatejash/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0398-random-pick-index](https://github.com/adityatejash/LeetCode/tree/master/0398-random-pick-index) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/adityatejash/LeetCode/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0575-distribute-candies](https://github.com/adityatejash/LeetCode/tree/master/0575-distribute-candies) |
 | [0817-linked-list-components](https://github.com/adityatejash/LeetCode/tree/master/0817-linked-list-components) |
@@ -829,6 +831,7 @@
 |  |
 | ------- |
 | [0384-shuffle-an-array](https://github.com/adityatejash/LeetCode/tree/master/0384-shuffle-an-array) |
+| [0398-random-pick-index](https://github.com/adityatejash/LeetCode/tree/master/0398-random-pick-index) |
 ## Polygons
 |  |
 | ------- |
@@ -849,4 +852,8 @@
 |  |
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityatejash/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/adityatejash/LeetCode/tree/master/0398-random-pick-index) |
 <!---LeetCode Topics End-->
