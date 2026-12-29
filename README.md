@@ -22,6 +22,7 @@
 | [0303-range-sum-query-immutable](https://github.com/adityatejash/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/adityatejash/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/adityatejash/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0380-insert-delete-getrandom-o1](https://github.com/adityatejash/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0384-shuffle-an-array](https://github.com/adityatejash/LeetCode/tree/master/0384-shuffle-an-array) |
 | [0392-is-subsequence](https://github.com/adityatejash/LeetCode/tree/master/0392-is-subsequence) |
 | [0414-third-maximum-number](https://github.com/adityatejash/LeetCode/tree/master/0414-third-maximum-number) |
@@ -283,6 +284,7 @@
 | [0319-bulb-switcher](https://github.com/adityatejash/LeetCode/tree/master/0319-bulb-switcher) |
 | [343-integer-break](https://github.com/adityatejash/LeetCode/tree/master/343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/adityatejash/LeetCode/tree/master/0357-count-numbers-with-unique-digits) |
+| [0380-insert-delete-getrandom-o1](https://github.com/adityatejash/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0384-shuffle-an-array](https://github.com/adityatejash/LeetCode/tree/master/0384-shuffle-an-array) |
 | [0398-random-pick-index](https://github.com/adityatejash/LeetCode/tree/master/0398-random-pick-index) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/adityatejash/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
@@ -361,6 +363,7 @@
 | [0299-bulls-and-cows](https://github.com/adityatejash/LeetCode/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/adityatejash/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/adityatejash/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0380-insert-delete-getrandom-o1](https://github.com/adityatejash/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0398-random-pick-index](https://github.com/adityatejash/LeetCode/tree/master/0398-random-pick-index) |
 | [0423-reconstruct-original-digits-from-english](https://github.com/adityatejash/LeetCode/tree/master/0423-reconstruct-original-digits-from-english) |
 | [0575-distribute-candies](https://github.com/adityatejash/LeetCode/tree/master/0575-distribute-candies) |
@@ -691,6 +694,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/adityatejash/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0303-range-sum-query-immutable](https://github.com/adityatejash/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0341-flatten-nested-list-iterator](https://github.com/adityatejash/LeetCode/tree/master/0341-flatten-nested-list-iterator) |
+| [0380-insert-delete-getrandom-o1](https://github.com/adityatejash/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0384-shuffle-an-array](https://github.com/adityatejash/LeetCode/tree/master/0384-shuffle-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adityatejash/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/adityatejash/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
@@ -834,6 +838,7 @@
 ## Randomized
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/adityatejash/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0384-shuffle-an-array](https://github.com/adityatejash/LeetCode/tree/master/0384-shuffle-an-array) |
 | [0398-random-pick-index](https://github.com/adityatejash/LeetCode/tree/master/0398-random-pick-index) |
 ## Polygons
