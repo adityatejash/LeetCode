@@ -233,6 +233,7 @@
 | [0020-valid-parentheses](https://github.com/adityatejash/LeetCode/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/adityatejash/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [150-evaluate-reverse-polish-notation](https://github.com/adityatejash/LeetCode/tree/master/150-evaluate-reverse-polish-notation) |
+| [0341-flatten-nested-list-iterator](https://github.com/adityatejash/LeetCode/tree/master/0341-flatten-nested-list-iterator) |
 | [496-next-greater-element-i](https://github.com/adityatejash/LeetCode/tree/master/496-next-greater-element-i) |
 | [503-next-greater-element-ii](https://github.com/adityatejash/LeetCode/tree/master/503-next-greater-element-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/adityatejash/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -655,6 +656,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/adityatejash/LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityatejash/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/adityatejash/LeetCode/tree/master/0257-binary-tree-paths) |
+| [0341-flatten-nested-list-iterator](https://github.com/adityatejash/LeetCode/tree/master/0341-flatten-nested-list-iterator) |
 | [0404-sum-of-left-leaves](https://github.com/adityatejash/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/adityatejash/LeetCode/tree/master/0429-n-ary-tree-level-order-traversal) |
 | [0951-flip-equivalent-binary-trees](https://github.com/adityatejash/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
@@ -667,6 +669,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/adityatejash/LeetCode/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityatejash/LeetCode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0257-binary-tree-paths](https://github.com/adityatejash/LeetCode/tree/master/0257-binary-tree-paths) |
+| [0341-flatten-nested-list-iterator](https://github.com/adityatejash/LeetCode/tree/master/0341-flatten-nested-list-iterator) |
 | [0404-sum-of-left-leaves](https://github.com/adityatejash/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0951-flip-equivalent-binary-trees](https://github.com/adityatejash/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
 | [1267-count-servers-that-communicate](https://github.com/adityatejash/LeetCode/tree/master/1267-count-servers-that-communicate) |
@@ -687,6 +690,7 @@
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/adityatejash/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0303-range-sum-query-immutable](https://github.com/adityatejash/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0341-flatten-nested-list-iterator](https://github.com/adityatejash/LeetCode/tree/master/0341-flatten-nested-list-iterator) |
 | [0384-shuffle-an-array](https://github.com/adityatejash/LeetCode/tree/master/0384-shuffle-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adityatejash/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/adityatejash/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
@@ -856,4 +860,12 @@
 |  |
 | ------- |
 | [0398-random-pick-index](https://github.com/adityatejash/LeetCode/tree/master/0398-random-pick-index) |
+## Queue
+|  |
+| ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/adityatejash/LeetCode/tree/master/0341-flatten-nested-list-iterator) |
+## Iterator
+|  |
+| ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/adityatejash/LeetCode/tree/master/0341-flatten-nested-list-iterator) |
 <!---LeetCode Topics End-->
