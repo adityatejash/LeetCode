@@ -4,19 +4,24 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-        int i = 1;
-        int j = n;
+        int l = 1;
+        int r = n;
 
-        while (i < j){
-            int m = i + (j - i) / 2;
+        int ans = 0;
 
-            if (isBadVersion(m)){
-                j = m;
+        while (l <= r) {
+            int m = l + (r - l) / 2;
+
+            bool b = isBadVersion(m);
+
+            if (b) {
+                ans = m;
+                r = m - 1;
             } else {
-                i = m + 1;
+                l = m + 1;
             }
         }
 
-        return i;
+        return ans;
     }
 };
